@@ -1782,5 +1782,222 @@ header nav{
 /**we do max-width instead of min-width because im working backwards**/
 @media screen and (max-width: 600px) {
     
+    /**===============Home Page===================**/
+    /**Homepage Header**/
+    header{
+        grid-template-columns: 70px minmax(0, 1fr) 68px;
+        padding: 1rem;
+        column-gap: 0.5rem;
+    }
+    header > img{
+        width: 70px;
+    }
+    .web-title h1{
+        font-size: 1.75rem;
+    }
+    .navlist{
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 0.75rem 0.5rem;
+        justify-items: center;
+    }
+    .navlist a{
+        font-size: 0.9rem;
+        white-space: nowrap;
+    }
+
+    /**Homepage Hero**/
+   .hero{
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 1.5rem;
+   }
+   .hero-text{
+    grid-column: 1;
+    grid-row: 1;
+    padding: 0;
+   }
+   .hero-text h2{
+    font-size: 2rem;
+   }
+   .hero > img{
+    grid-column: 1;
+    grid-row: 2;
+    width: 100%;
+    height: auto;
+   }
+   .hero-bttns{
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+   }
+   .hero-bttns li{
+    width: 100%;
+   }
+   .hero-bttns a{
+    display: block;
+    width: 100%;
+   }
+
+   /**MTC Preview**/
+   .cats-preview{
+    padding: 1.5rem;
+   }
+   .cat-carousel{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+   }
+   .cat-track{
+    display: block;
+    flex: 1;
+    min-width: 0;
+   }
+   .cat-track >.cat-card {
+       display: none;
+   }
+   .cat-track > .cat-card:first-child{
+    display: flex;
+    width: 100%;
+    min-width: 0;
+   }
+   .carousel-prev,
+   .carousel-next{
+    width: 36px;
+    height: 36px;
+   }
+
+   /**Cafe Preview**/
+   .cafe-preview{
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 1.5rem;
+   }
+   .cafe-img{
+    grid-column: 1;
+    grid-row: 1;
+   }
+   .cafe-img{
+    width: 100%;
+    height: auto;
+   }
+   .cafe-info{
+    grid-column: 1;
+    grid-row: 2;
+   }
+   .cafe-hours{
+    grid-column: 1;
+    grid-row: 3;
+   }
+
+   /**Cat Info Preview**/
+   .info-preiew{
+    padding: 1.5rem;
+   }
+   .cat-facts{
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+   }
+   .fact-blurb{
+    gap: 1rem;
+   }
+   .fact-icon{
+    width: 64px;
+    height: 64px;
+   }
+   .section-heading{
+    gap: 1rem;
+   }
+   .section-heading h2{
+    font-size: 1.75rem;
+   }
+   .section-heading .section-link{
+    font-size: 1rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+   }
+
+   /**============Footer=================**/
+   .footer{
+    padding: 2rem 1.5rem 1rem;
+   }
+   .footer-content{
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+   }
+   .footer-brand{
+    border-right: none;
+    padding-right: 0;
+    gap: 1rem;
+   }
+   .footer-logo{
+    width: 80px;
+   }
+   .footer-title{
+    font-size: 1.75rem;
+   }
+   .footer-hours,
+   .footer-socials{
+    min-height: auto;
+    width: 100%;
+    border-left: none;
+    padding: 1.5rem 0 0;
+    border-top: 1px solid var(--charcoal-brown);
+   }
+   .footer-copyright{
+    margin-top: 2rem;
+   }
+
+   /**===========MTC Page - Cat Gallery================**/
+   .cat-directory{
+    padding: 1.5rem;
+   }
+   .cat-grid{
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+   }
+   .cat-directory .cat-card{
+    width: 100%;
+    min-width: 0;
+   }
+
+   /**expanded cards**/
+   .expanded-content{
+    grid-template-columns: 1fr;
+    gap: 2rem;
+   }
+   .expanded-img{
+    grid-column: 1;
+    grid-row: 1;
+    width: 100%;
+    max-width: 280px;
+    margin: 0 auto 2.5rem;
+   }
+   .expanded-text{
+    grid-column: 1;
+    grid-row: 2;
+    min-width: 0;
+   }
+
+   /**adoption preview in MTC page**/
+   .adopt-preview{
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 2rem 1.5rem;
+    justify-items: center;
+    text-align: center;
+   }
+   .adopt-img img{
+    width: 90px;
+    height: auto;
+   }
+   .adopt-info{
+    min-width: 0;
+   }
+   .adopt-info p{
+    max-width: 100%;
+   }
+
+   /**=====================Cafe Page========================**/
 }
 

@@ -146,11 +146,14 @@ if (catGrid) {
 
 /**=============HOME PAGE CAT PREVIEW==================**/
 
-/**Makes sure home page carousel has 3 cat cards visible at a time**/
+//Makes sure home page carousel has 3 cat cards visible at a time
 let currentIndex = 0;
 const catsVisible = 3;
 
-
+//Displays only one cat card on mobile sizing
+if(window.matchMedia("(max-wdith: 600px)").matches){
+    catVisible = 1;
+}
 const catTrack = document.querySelector(".cat-track");
 if (catTrack) {
     function renderCats() {
