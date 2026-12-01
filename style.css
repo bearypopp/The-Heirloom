@@ -1999,5 +1999,116 @@ header nav{
    }
 
    /**=====================Cafe Page========================**/
+   #cafe-hero{
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 2rem 1.5rem;
+   }
+   #cafe-hero .cafe-text{
+    grid-column: 1;
+    grid-row: 1;
+   }
+   #cafe-hero > img{
+    grid-column: 1;
+    grid-row: 2;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+   }
+   #cafe-hero .cafe-text h2{
+    font-size: 2rem;
+   }
+    #cafe-hero .cafe-text p{
+    font-size: 1rem;
+   }
+
+   /**Cafe Menu Cards**/
+   .menu-grid{
+    grid-template-columns: minmax(0, 1fr);
+   }
+
+   /**============Info Page=================**/
+   #info-hero{
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 2rem 1.5rem;
+   }
+   #info-hero .hero-text{
+    grid-column: 1;
+    grid-row: 1;
+    padding: 0;
+   }
+   #info-hero > img{
+    grid-column: 1;
+    grid-row: 2;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+   }
+   #info-hero .hero-text h2{
+    font-size: 2rem;
+   }
+   .cat-care{
+    padding: 2rem 1.5rem;
+   }
+   .cat-care h2{
+    font-size: 1.85rem;
+    margin-bottom: 1rem;
+   }
+   .cat-care p{
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 1.25;
+   }
+   #comfy-home{
+    padding: 2rem 1.5rem;
+   }
+   .comfy-content{
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+   }
+   .comfy-text{
+    grid-column: 1;
+    grid-row: 1;
+    min-width: 0;
+   }
+   .comfy-content > img{
+    grid-column: 1;
+    grid-row: 2;
+    width: 200px;
+    height: 200px;
+    max-width: 100%;
+    margin: 0 auto;
+   }
+
+   /**=============Adoption Form================**/
+
+   /**lays the city, state, and zip vertically stacked**/
+   #adoption-form .form-row-address{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+   }
+   .form-row-address .form-field{
+        min-width: 0;
+   }
+   .form-row-address input,
+   .form-row-address select{
+    width: 100%;
+    box-sizing: border-box;
+   }
+
+   /**adoption info block**/
+   .adoption-info{
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+   }
+   .adoption-info-block{
+    padding: 1.5rem;
+   }
+   /**=============Visit Us + Contact================**/
+
+   /**Visit Us Section**/
+   
 }
 
