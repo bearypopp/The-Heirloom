@@ -1701,12 +1701,10 @@ header nav{
     .footer-title{
         font-size: 1.75rem;
     }
-    .footer-hours,
-    .footer-socials{
-        border-left: 1px solid var(--charcoal-brown);
+    .footer-hours{
+        border-left: none;
     }
     .footer-brand{
-        border-right: 1px solid var(--charcoal-brown);
         border-right: 1px solid var(--charcoal-brown);
         padding-right: 1rem;
     }
